@@ -3,7 +3,397 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>JS Assignment (Ch 21-25)</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f7f6;
+        color: #333;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        text-align: center;
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+      }
+      .question-card {
+        background: #fafafa;
+        border-left: 5px solid #3498db;
+        padding: 15px;
+        margin: 20px 0;
+        border-radius: 0 4px 4px 0;
+      }
+      h3 {
+        margin-top: 0;
+        color: #2c3e50;
+      }
+      p {
+        font-style: italic;
+        color: #666;
+      }
+      button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 14px;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      button:hover {
+        background-color: #2980b9;
+      }
+      .output-box {
+        margin-top: 15px;
+        padding: 12px;
+        background: #eef2f5;
+        border-radius: 4px;
+        font-family: monospace;
+        white-space: pre-line;
+        display: none;
+        border: 1px solid #dcdde1;
+      }
+    </style>
   </head>
-  <body></body>
+  <body>
+    <div class="container">
+      <h1>JavaScript Assignment (Chapters 21-25)</h1>
+
+      <div class="question-card">
+        <h3>
+          Q1. Write a program that takes two user inputs for first and last name
+          using prompt and merge them in a new variable titled fullName. Greet
+          the user using his full name.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var firstName = prompt("Enter your first name:");
+var lastName = prompt("Enter your last name:");
+var fullName = firstName + " " + lastName;
+alert("Assalam Alaikum, " + fullName + " !");
+        </pre>
+        <button onclick="runQ1()">Run Code</button>
+        <div id="output1" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q2. Write a program to take a user input about his favorite mobile
+          phone model. Find and display the length of user input in your
+          browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var favPhone = prompt("Enter your favorite mobile phone model:");
+var result = "My favorite phone is: " + favPhone + "\nLength of string: " + favPhone.length;
+displayOutput("output2", result);
+        </pre>
+        <button onclick="runQ2()">Run Code</button>
+        <div id="output2" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q3. Write a program to find the index of letter “n” in the word
+          “Pakistani” and display the result in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var word = "Pakistani";
+var result = "String: " + word + "\nIndex of 'n': " + word.indexOf("n");
+displayOutput("output3", result);
+        </pre>
+        <button onclick="runQ3()">Run Code</button>
+        <div id="output3" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q4. Write a program to find the last index of letter “l” in the word
+          “Hello World” and display the result in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var str = "Hello World";
+var lastIndexOfL = str.lastIndexOf("l");
+var result = "String: " + str + "\nLast index of 'l': " + lastIndexOfL;
+displayOutput("output4", result);
+        </pre>
+        <button onclick="runQ4()">Run Code</button>
+        <div id="output4" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q5. Write a program to find the character at 3rd index in the word
+          “Pakistani” and display the result in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var country = "Pakistani";
+var charAt = country.charAt(3);
+var result = "String: " + country + "\nCharacter at index 3: " + charAt;
+displayOutput("output5", result);
+        </pre>
+        <button onclick="runQ5()">Run Code</button>
+        <div id="output5" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>Q6. Repeat Q1 using string concat() method.</h3>
+        <h4>CODE:</h4>
+        <pre>
+var firstName = prompt("Enter your first name:");
+var lastName = prompt("Enter your last name:");
+var fullName = firstName.concat(" ", lastName);
+alert("Assalam Alaikum, " + fullName + " !");
+        </pre>
+        <button onclick="runQ6()">Run Code</button>
+        <div id="output6" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q7. Write a program to replace the “Hyder” to “Islam” in the word
+          “Hyderabad” and display the result in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var city = "Hyderabad";
+var replacedCity = city.replace("Hyder", "Islam");
+var result = "City: " + city + "\nAfter replacement: " + replacedCity;
+displayOutput("output7", result);
+        </pre>
+        <button onclick="runQ7()">Run Code</button>
+        <div id="output7" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q8. Write a program to replace all occurrences of “and” in the string
+          with “&” and display the result in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var message = "Ali and Sami are best friends. They play cricket and football together.";
+var newMessage = message.replaceAll("and", "&");
+var result = "Original Message: " + message + "\n\nAfter Replacement: " + newMessage;
+displayOutput("output8", result);
+        </pre>
+        <button onclick="runQ8()">Run Code</button>
+        <div id="output8" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q9. Write a program that converts a string “472” to a number 472.
+          Display the values & types in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var stringVal = "472";
+var numberVal = Number(stringVal);
+var result = "Value: " + stringVal + "\nType: " + typeof stringVal + "\n\nValue: " + numberVal + "\nType: " + typeof numberVal;
+displayOutput("output9", result);
+        </pre>
+        <button onclick="runQ9()">Run Code</button>
+        <div id="output9" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q10. Write a program that takes user input. Convert and show the input
+          in capital letters.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var userInput = prompt("Enter any text:");
+var upperCaseInput = userInput.toUpperCase();
+var result = "User input: " + userInput + "\nUpper case: " + upperCaseInput;
+displayOutput("output10", result);
+        </pre>
+        <button onclick="runQ10()">Run Code</button>
+        <div id="output10" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q11. Write a program that takes user input. Convert and show the input
+          in title case.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var userInput = prompt("Enter a word:");
+var titleCaseInput = userInput.charAt(0).toUpperCase() + userInput.slice(1).toLowerCase();
+var result = "User input: " + userInput + "\nTitle case: " + titleCaseInput;
+displayOutput("output11", result);
+        </pre>
+        <button onclick="runQ11()">Run Code</button>
+        <div id="output11" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>
+          Q12. Write a program that converts the variable num to string. Remove
+          the dot to display “3536” display in your browser.
+        </h3>
+        <h4>CODE:</h4>
+        <pre>
+var num = 35.36;
+var numStr = num.toString();
+var resultStr = numStr.replace(".", "");
+var result = "Number: " + num + "\nResult: " + resultStr;
+displayOutput("output12", result);
+        </pre>
+        <button onclick="runQ12()">Run Code</button>
+        <div id="output12" class="output-box"></div>
+      </div>
+
+      <div class="question-card">
+        <h3>Helper function to show output on screen</h3>
+        <h4>CODE:</h4>
+        <pre>
+function displayOutput(id, text) {
+  var element = document.getElementById(id);
+  element.style.display = "block";
+  element.innerText = text;
+}
+        </pre>
+      </div>
+    </div>
+
+    <script>
+      function displayOutput(id, text) {
+        var element = document.getElementById(id);
+        element.style.display = "block";
+        element.innerText = text;
+      }
+
+      function runQ1() {
+        var firstName = prompt("Enter your first name:");
+        var lastName = prompt("Enter your last name:");
+        if (firstName && lastName) {
+          var fullName = firstName + " " + lastName;
+          alert("Assalam Alaikum, " + fullName + " !");
+          displayOutput("output1", fullName);
+        }
+      }
+
+      function runQ2() {
+        var favPhone = prompt("Enter your favorite mobile phone model:");
+        if (favPhone) {
+          var result =
+            "My favorite phone is: " +
+            favPhone +
+            "\nLength of string: " +
+            favPhone.length;
+          displayOutput("output2", result);
+        }
+      }
+
+      function runQ3() {
+        var word = "Pakistani";
+        var result = "String: " + word + "\nIndex of 'n': " + word.indexOf("n");
+        displayOutput("output3", result);
+      }
+
+      function runQ4() {
+        var str = "Hello World";
+        var lastIndexOfL = str.lastIndexOf("l");
+        var result = "String: " + str + "\nLast index of 'l': " + lastIndexOfL;
+        displayOutput("output4", result);
+      }
+
+      function runQ5() {
+        var country = "Pakistani";
+        var charAt = country.charAt(3);
+        var result = "String: " + country + "\nCharacter at index 3: " + charAt;
+        displayOutput("output5", result);
+      }
+
+      function runQ6() {
+        var firstName = prompt("Enter your first name:");
+        var lastName = prompt("Enter your last name:");
+        if (firstName && lastName) {
+          var fullName = firstName.concat(" ", lastName);
+          alert("Assalam Alaikum, " + fullName + " !");
+          displayOutput("output6", "Greeted user using concat(): " + fullName);
+        }
+      }
+
+      function runQ7() {
+        var city = "Hyderabad";
+        var replacedCity = city.replace("Hyder", "Islam");
+        var result = "City: " + city + "\nAfter replacement: " + replacedCity;
+        displayOutput("output7", result);
+      }
+
+      function runQ8() {
+        var message =
+          "Ali and Sami are best friends. They play cricket and football together.";
+        var newMessage = message.replaceAll("and", "&");
+        var result =
+          "Original Message: " +
+          message +
+          "\n\nAfter Replacement: " +
+          newMessage;
+        displayOutput("output8", result);
+      }
+
+      function runQ9() {
+        var stringVal = "472";
+        var numberVal = Number(stringVal);
+        var result =
+          "Value: " +
+          stringVal +
+          "\nType: " +
+          typeof stringVal +
+          "\n\nValue: " +
+          numberVal +
+          "\nType: " +
+          typeof numberVal;
+        displayOutput("output9", result);
+      }
+
+      function runQ10() {
+        var userInput = prompt("Enter any text:");
+        if (userInput) {
+          var upperCaseInput = userInput.toUpperCase();
+          var result =
+            "User input: " + userInput + "\nUpper case: " + upperCaseInput;
+          displayOutput("output10", result);
+        }
+      }
+
+      function runQ11() {
+        var userInput = prompt("Enter a word:");
+        if (userInput) {
+          var titleCaseInput =
+            userInput.charAt(0).toUpperCase() +
+            userInput.slice(1).toLowerCase();
+          var result =
+            "User input: " + userInput + "\nTitle case: " + titleCaseInput;
+          displayOutput("output11", result);
+        }
+      }
+
+      function runQ12() {
+        var num = 35.36;
+        var numStr = num.toString();
+        var resultStr = numStr.replace(".", "");
+        var result = "Number: " + num + "\nResult: " + resultStr;
+        displayOutput("output12", result);
+      }
+    </script>
+  </body>
 </html>
